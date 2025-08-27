@@ -10,7 +10,7 @@ app.use(cookieParser());
 
 // Global middleware first
 app.use(cors({
-  origin: ['http://localhost:3000', 'https://stockmarket-seven.vercel.app/'], // Your Next.js frontend URL
+  origin: ['http://localhost:3000', 'https://stockmarket-seven.vercel.app'], // Your Next.js frontend URL
   credentials: true,
   methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
   allowedHeaders: ['Content-Type', 'Authorization']
